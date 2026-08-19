@@ -1,8 +1,8 @@
 <h1>Course Overview</h1>
 <h2>General Structure</h2>
 
-- Creative Development (CRD)
-- Data (DAT)
-- Algorithms & Programming (AAP)
-- Computing Systems & Networks (CSN)
-- Impact of Computing (IOC)
+- Creative Development or CRD
+- [Data or DAT](DAT.md)
+- Algorithms & Programming or AAP
+- Computing Systems & Networks or CSN
+- Impact of Computing or IOC
