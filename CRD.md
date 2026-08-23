@@ -1,5 +1,5 @@
 <h1>Creative Development Unit</h1>
-<p>All notes are self written in an attempt to quickly write down what I know about the class.</p>
+<p>All notes are self written in an attempt to quickly write down what I know about the class. Click <a href="courseOverview.md">here</a> to go back to the table of contents.</p>
 <h2>Copyright Laws</h2>
 <p>Copyright laws protect the rights of creators and owners of original works. The concept of intellectual property is central to these laws. For example, if I come up with an idea, as the creator of the idea, I have the rights to receive credit and/or profit from its use, in accordance with the modern copyright framework.
 
