@@ -19,10 +19,11 @@ Hexadecimal digits are called hex digits.
 <h3>Base 10 (decimal) to 2 (binary)</h3>
 <p>
   example
-$$
-2^7   2^6   2^5   2^4   2^3   2^2   2^1   2^0
-128   64    32    16    8     4     2     1
-$$
+
+
+| 2<sup>7</sup> | 2<sup>6</sup> | 2<sup>5</sup> | 2<sup>4</sup> | 2<sup>3</sup> | 2<sup>2</sup> | 2<sup>1</sup> | 2<sup>0</sup> |
+
+| 128 | 64 | 32 | 16 | 8 | 4 | 2   |    1   |
 
 Can 128 subtract from 157 without reaching the negatives? Yes. 
 157 - 128 = 29.
@@ -49,3 +50,15 @@ Repeat until you get:
 <p>Now, we can check our previous answer.
 
 </p>
+<h3>Base 10 to 16</h3>
+<p>To convert from base 10 to base 16, we can use the same method as we did for base 10 to base 2. We can use the powers of 16
+$$
+16^3   16^2   16^1   16^0
+4096   256    16     1
+$$
+</p>
+<h4>Full Byte</h4>
+<p>A full byte is 8 bits. A full byte can be represented in hexadecimal as two hex digits. Each hex digit represents 4 bits. For example, the binary number 11011011 can be represented in hexadecimal as DB. The first 4 bits (1101) correspond to the hex digit D, and the last 4 bits (1011) correspond to the hex digit B. Therefore, the binary number 11011011 is equivalent to the hexadecimal number DB.</p>
+<p>255 is the max value that can be represented in the standard 8-bit byte. In hexadecimal, this is represented as FF. The binary representation of 255 is 11111111, which corresponds to the hexadecimal digits F and F.
+
+To go further, we can represent 256 by adding a place value to make it a 9-bit number. In hexadecimal, this would be represented as 100. The binary representation of 256 is 100000000, which corresponds to the hexadecimal digits 1 and 0.</p>
