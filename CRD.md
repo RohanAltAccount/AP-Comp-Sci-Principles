@@ -1,3 +1,48 @@
+<style>
+    @import url('https://googleapis.com');
+  body {
+    font-family: 'Jetbrains Mono', 'Apple System', 'Segoe UI', 'Roboto', 'Ubuntu', 'Cantarell', 'Noto Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+    color: #efefefff;
+  }
+  h1 {
+    color: #d8cfcfff;
+    font-family: 'Roboto', sans-serif;
+  }
+  h2 {
+    color: #ece9e9ff;
+    font-family: 'Roboto', sans-serif;
+  }
+  a {
+    color: #c1c1c1ff;
+
+    transition: color 0.2s ease;
+  }
+  a:hover {
+    color: #ffffffff;
+    text-decoration: none;
+  }
+  p {
+    margin-bottom: 15px;
+    font-size: 16px;
+  }
+  section {
+    background-color: #373737ff;
+
+    padding: 100px;
+    transform: translateY(-14px);
+    transition: transform 0.3s ease;
+  }
+  section:hover {
+
+        transform: translateY(0px);
+
+  }
+
+</style>
+</style>
+<section>
 <h1>Creative Development Unit</h1>
 <p>All notes are self written in an attempt to quickly write down what I know about the class. Click <a href="courseOverview.md">here</a> to go back to the table of contents.</p>
 <h2>Copyright Laws</h2>
@@ -43,3 +88,4 @@ One major challenge of IP in the modern era is that as the volume of digital con
 </li>
 <li>What is “freebooting,” and why is it problematic for content creators?
 <p><strong>Freebooting is the unauthorized copying of online content and rehosting on another site. It is problematic because it does not give credit back to the original creator.</strong></p>
+</section>
