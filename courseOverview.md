@@ -3,6 +3,6 @@
 
 - [Creative Development or CRD](CRD.md)
 - [Data or DAT](DAT.md)
-- Algorithms & Programming or AAP
-- Computing Systems & Networks or CSN
-- Impact of Computing or IOC
+- [Algorithms & Programming or AAP](AAP.md)
+- [Computing Systems & Networks or CSN](CSN.md)
+- [Impact of Computing or IOC](IOC.md)
