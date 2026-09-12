@@ -4,3 +4,19 @@
 <p>All notes are self written in an attempt to quickly write down what I know about the class. Click <a href="courseOverview.md">here</a> to go back to the table of contents.</p>
 
 </section>
+
+
+Language: python
+
+For loop: fixed number of times to repeatedly run
+
+While loop: unknown number of times to repeatedly run based on a certain set of condition(s)
+
+Street: horizontal
+Avenue: vertical
+
+Indentation: to organize code in a way that is recognizable by the compiler and to recognize embedded functions or statements
+
+def to define function
+def functionName():
+call a function with functionName()
