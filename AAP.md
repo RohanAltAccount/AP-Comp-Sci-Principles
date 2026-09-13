@@ -29,13 +29,19 @@ call a function with functionName()
 ```python
 for i in range(5):
   move()
-# moves 5 times
+"""
+moves 5 times
+"""
 while front_clear() and number_steps==3:
   turn_right()
   move()
-# turns right and moves until the front is not clear and the number of moves is not equal to 3.
+"""
+turns right and moves until the front is not clear and the number of moves is not equal to 3.
+"""
 def move_straight():
   move()
   move()
-# moves twice
+"""
+moves twice
+"""
 ```
