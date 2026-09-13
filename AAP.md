@@ -31,7 +31,7 @@ call a function with functionName()
 ```
 for i in range(5):
     move()
-
+# this moves 5 times
 while front_clear() and number_steps == 3:
     turn_right()
     move()
