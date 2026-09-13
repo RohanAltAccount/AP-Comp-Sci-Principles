@@ -28,20 +28,16 @@ call a function with functionName()
 <h2>Examples of each of these</h2>
 ```python
 for i in range(5):
-  move()
-"""
-moves 5 times
-"""
-while front_clear() and number_steps==3:
-  turn_right()
-  move()
-"""
-turns right and moves until the front is not clear and the number of moves is not equal to 3.
-"""
+    move()
+    """ moves 5 times """
+
+while front_clear() and number_steps == 3:
+    turn_right()
+    move()
+    """ turns right and moves until the front is not clear and the number of moves is not equal to 3. """
+
 def move_straight():
-  move()
-  move()
-"""
-moves twice
-"""
+    move()
+    move()
+    """ moves twice """
 ```
