@@ -35,8 +35,9 @@ for i in range(5):
 while front_clear() and number_steps == 3:
     turn_right()
     move()
-
+# this turns right and moves repeatedly until either of the conditions are false
 def move_straight():
     move()
     move()
+# this moves twice
 ```
